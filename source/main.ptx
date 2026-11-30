@@ -182,8 +182,8 @@
 
 <!-- WEEK 14 -->
 
-<xi:include href="./notes/secVIII-3.ptx"/>
-<!--<xi:include href="./notes/secVIII-3-sols.ptx"/> -->
+<!--<xi:include href="./notes/secVIII-3.ptx"/>-->
+<xi:include href="./notes/secVIII-3-sols.ptx"/> 
 
 <xi:include href="./notes/secVIII-4.ptx"/>
 <!--<xi:include href="./notes/secVIII-4-sols.ptx"/>-->
@@ -196,7 +196,7 @@
 
 <!-- WEEK 15 -->
 <xi:include href="./notes/secVIII-6.ptx"/>
-<xi:include href="./notes/secVIII-6-sols.ptx"/>
+<!--<xi:include href="./notes/secVIII-6-sols.ptx"/> -->
 
 
      
