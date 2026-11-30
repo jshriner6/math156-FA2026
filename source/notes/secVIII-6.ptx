@@ -1,0 +1,140 @@
+
+        <worksheet margin="1in" bottom="1.25cm" xml:id="sec-VIII-6">
+        <title><m>\S VIII.6</m>: The Fundamental Theorem of Calculus</title>
+            <page>
+                <exercise workspace="2in">
+                    <title>Motivation: The Fundamental Theorem of Calculus</title>
+                    <statement>
+                        <p>
+                            
+                        </p>
+                    </statement>
+                
+                </exercise>
+                <exercise workspace="4in">
+                    <title>Example: Motivating the FTC</title>
+                    <statement>
+                        <p>
+                            Let <m>v(t)= -32t + 16</m> be the velocity of an object at time <m>t</m>. If the object's initial position is <m>32</m> feet,
+                            what is the displacement
+                            of the object from <m>t=0</m> to <m>t=2</m>?
+                        </p>
+                    </statement>
+                    
+                    
+                </exercise>
+
+            </page>
+            <page>
+                <exercise workspace="3in">
+                    <title>The FTC</title>
+                    <statement>
+                        <p>
+                            Let <m>f(x)</m> be a continuous function on <m>[a,b]</m>, and <m>F(x)</m> an antiderivative of 
+                            <m>f(x)</m>. Then
+                        </p>
+                    </statement>
+                    
+                    
+                </exercise>
+                <exercise workspace="3in">
+                    <title>Example: The FTC</title>
+                    <statement>
+                        <p>
+                            <m>\displaystyle \int_0^1 x^2 \quad dx</m>
+                        </p>
+                    </statement>
+                    
+                    
+                </exercise>
+            </page>
+            <page>
+                <exercise>
+                    <title>Practice: The FTC</title>
+                    <task workspace="2in">
+                        <statement>
+                            <p>
+                                <m>\displaystyle \int_{-1}^4 2-2x \quad dx</m>
+                            </p>
+                        </statement>
+                    </task>
+                    <task workspace="2in">
+                        <statement>
+                            <p>
+                                <m>\displaystyle \int_{0}^{\pi/2} \sin(x) \quad dx</m>
+                            </p>
+                        </statement>
+                    </task>
+                    <task workspace="2in">
+                        <statement>
+                            <p>
+                                <m>\displaystyle \int_{0}^1 e^x \quad dx</m>
+                            </p>
+                        </statement>
+                    </task>
+                    <task workspace="2in">
+                        <statement>
+                            <p>
+                                <m>\displaystyle \int_{-1}^1 x^5 \quad dx</m>
+                            </p>
+                        </statement>
+                    </task>
+                    <task workspace="2in">
+                        <statement>
+                            <p>
+                                <m>\displaystyle \int_{0}^2 3x^3 - 2x^2 - e^x \quad dx</m>
+                            </p>
+                        </statement>
+                    </task>
+                    
+                    
+                </exercise>
+            </page>
+            <page>
+                <exercise workspace="2in">
+                    <title>Example: The FTC and Substitution</title>
+                    <statement>
+                        <p>
+                            <m>\displaystyle \int_1^2 x e^{x^2} \quad dx</m>
+                        </p>
+                    </statement>
+                    
+                    
+                </exercise>
+
+                <exercise>
+                    <title>Practice: The FTC and Substitution</title>
+                    <task workspace="3in">
+                        <statement>
+                            <p>
+                                <m>\displaystyle \int_{1}^{2} \frac{x}{1+4x^2} \quad dx</m>
+                            </p>
+                        </statement>
+                    </task>
+                    <task workspace="3in">
+                        <statement>
+                            <p>
+                                <m>\displaystyle \int_{2/\pi}^{4/\pi} \frac{\cos\left(\frac{1}{x}\right)}{x^2} \quad dx</m>
+                            </p>
+                        </statement>
+                    </task>
+                    
+                </exercise>
+            </page>
+            <page>
+                <exercise>
+                    <title>Interpreting Integrals with the FTC</title>
+                    <statement>
+                     
+                            <image source="total-change.jpeg" width="50%">
+                                <shortdescription>Graph of rate function in gallons per day with respect to time (in days), with
+                                    the area accumulated between day 4 and 10 shaded.
+                                </shortdescription>
+                            </image>
+                       
+                    </statement>
+                    
+                </exercise>
+            </page>
+
+        </worksheet>
