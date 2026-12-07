@@ -195,8 +195,8 @@
 <xi:include href="./notes/secVIII-5-2-sols.ptx"/> 
 
 <!-- WEEK 15 -->
-<xi:include href="./notes/secVIII-6.ptx"/>
-<!--<xi:include href="./notes/secVIII-6-sols.ptx"/> -->
+<!--<xi:include href="./notes/secVIII-6.ptx"/>-->
+<xi:include href="./notes/secVIII-6-sols.ptx"/> 
 
 
      
