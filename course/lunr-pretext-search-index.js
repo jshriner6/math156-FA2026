@@ -3115,85 +3115,85 @@ var ptx_lunr_docs = [
   "body": " Practice: Properties of Definite Integrals   Compute .   Graph of a piecwise function g.         "
 },
 {
-  "id": "sec-VIII-6",
+  "id": "sec-VIII-6-sols",
   "level": "1",
-  "url": "sec-VIII-6.html",
+  "url": "sec-VIII-6-sols.html",
   "type": "Worksheet",
   "number": "",
-  "title": "<span class=\"process-math\">\\(\\S VIII.6\\text{:}\\)<\/span> The Fundamental Theorem of Calculus",
-  "body": " : The Fundamental Theorem of Calculus    Motivation: The Fundamental Theorem of Calculus        Example: Motivating the FTC   Let be the velocity of an object at time . If the object's initial position is feet, what is the displacement of the object from to ?       The FTC   Let be a continuous function on , and an antiderivative of . Then     Example: The FTC           Practice: The FTC                                         Example: The FTC and Substitution         Practice: The FTC and Substitution                    Interpreting Integrals with the FTC    Graph of rate function in gallons per day with respect to time (in days), with the area accumulated between day 4 and 10 shaded.      "
+  "title": "<span class=\"process-math\">\\(\\S VIII.6\\text{:}\\)<\/span> The Fundamental Theorem of Calculus (Complete)",
+  "body": " : The Fundamental Theorem of Calculus (Complete)    Motivation: The Fundamental Theorem of Calculus       We've conceptually defined definite integrals, but practically they're hard to compute. We'll make a connection to previous ideas that makes this easier.     Example: Motivating the FTC   Let be the velocity of an object at time . If the object's initial position is feet, what is the displacement of the object from to ?    There are two approaches we could take to answering this question. The first would be to find the position function (i.e., the antiderivative satisfying the initial condition), and then compute .  The second would be to graph , and find the signed area between and the input axis between and . That is, compute .  These approaches compute the same thing. In symbols, , which illustrates the important relationship described by the Fundamental Theorem of Calculus.       The FTC   Let be a continuous function on , and an antiderivative of . Then     . It is common to notate as      Example: The FTC                Practice: The FTC                                                                  Example: The FTC and Substitution        Letting , we obtain and solve the following definite integral with respect to : .     Practice: The FTC and Substitution         Letting , we convert this definite integral to            Letting , we convert this definite integral to         Interpreting Integrals with the FTC    Graph of rate function in gallons per day with respect to time (in days), with the area accumulated between day 4 and 10 shaded.     The FTC tells us how to interpret a definite integral when the function we're integrating has units. For example, if has units gallons per day and is an antiderivative of , then will have units of gallons. This tells us that an integral like tells us about the total change in gallons from day 4 to day 10.     "
 },
 {
-  "id": "sec-VIII-6-2-1",
+  "id": "sec-VIII-6-sols-2-1",
   "level": "2",
-  "url": "sec-VIII-6.html#sec-VIII-6-2-1",
+  "url": "sec-VIII-6-sols.html#sec-VIII-6-sols-2-1",
   "type": "Worksheet Exercise",
   "number": "1",
   "title": "Motivation: The Fundamental Theorem of Calculus.",
-  "body": " Motivation: The Fundamental Theorem of Calculus      "
+  "body": " Motivation: The Fundamental Theorem of Calculus       We've conceptually defined definite integrals, but practically they're hard to compute. We'll make a connection to previous ideas that makes this easier.   "
 },
 {
-  "id": "sec-VIII-6-2-2",
+  "id": "sec-VIII-6-sols-2-2",
   "level": "2",
-  "url": "sec-VIII-6.html#sec-VIII-6-2-2",
+  "url": "sec-VIII-6-sols.html#sec-VIII-6-sols-2-2",
   "type": "Worksheet Exercise",
   "number": "2",
   "title": "Example: Motivating the FTC.",
-  "body": " Example: Motivating the FTC   Let be the velocity of an object at time . If the object's initial position is feet, what is the displacement of the object from to ?   "
+  "body": " Example: Motivating the FTC   Let be the velocity of an object at time . If the object's initial position is feet, what is the displacement of the object from to ?    There are two approaches we could take to answering this question. The first would be to find the position function (i.e., the antiderivative satisfying the initial condition), and then compute .  The second would be to graph , and find the signed area between and the input axis between and . That is, compute .  These approaches compute the same thing. In symbols, , which illustrates the important relationship described by the Fundamental Theorem of Calculus.   "
 },
 {
-  "id": "sec-VIII-6-3-1",
+  "id": "sec-VIII-6-sols-3-1",
   "level": "2",
-  "url": "sec-VIII-6.html#sec-VIII-6-3-1",
+  "url": "sec-VIII-6-sols.html#sec-VIII-6-sols-3-1",
   "type": "Worksheet Exercise",
   "number": "3",
   "title": "The FTC.",
-  "body": " The FTC   Let be a continuous function on , and an antiderivative of . Then   "
+  "body": " The FTC   Let be a continuous function on , and an antiderivative of . Then     . It is common to notate as    "
 },
 {
-  "id": "sec-VIII-6-3-2",
+  "id": "sec-VIII-6-sols-3-2",
   "level": "2",
-  "url": "sec-VIII-6.html#sec-VIII-6-3-2",
+  "url": "sec-VIII-6-sols.html#sec-VIII-6-sols-3-2",
   "type": "Worksheet Exercise",
   "number": "4",
   "title": "Example: The FTC.",
-  "body": " Example: The FTC       "
+  "body": " Example: The FTC            "
 },
 {
-  "id": "sec-VIII-6-4-1",
+  "id": "sec-VIII-6-sols-4-1",
   "level": "2",
-  "url": "sec-VIII-6.html#sec-VIII-6-4-1",
+  "url": "sec-VIII-6-sols.html#sec-VIII-6-sols-4-1",
   "type": "Worksheet Exercise",
   "number": "5",
   "title": "Practice: The FTC.",
-  "body": " Practice: The FTC                                     "
+  "body": " Practice: The FTC                                                              "
 },
 {
-  "id": "sec-VIII-6-5-1",
+  "id": "sec-VIII-6-sols-5-1",
   "level": "2",
-  "url": "sec-VIII-6.html#sec-VIII-6-5-1",
+  "url": "sec-VIII-6-sols.html#sec-VIII-6-sols-5-1",
   "type": "Worksheet Exercise",
   "number": "6",
   "title": "Example: The FTC and Substitution.",
-  "body": " Example: The FTC and Substitution       "
+  "body": " Example: The FTC and Substitution        Letting , we obtain and solve the following definite integral with respect to : .   "
 },
 {
-  "id": "sec-VIII-6-5-2",
+  "id": "sec-VIII-6-sols-5-2",
   "level": "2",
-  "url": "sec-VIII-6.html#sec-VIII-6-5-2",
+  "url": "sec-VIII-6-sols.html#sec-VIII-6-sols-5-2",
   "type": "Worksheet Exercise",
   "number": "7",
   "title": "Practice: The FTC and Substitution.",
-  "body": " Practice: The FTC and Substitution                "
+  "body": " Practice: The FTC and Substitution         Letting , we convert this definite integral to            Letting , we convert this definite integral to     "
 },
 {
-  "id": "sec-VIII-6-6-1",
+  "id": "sec-VIII-6-sols-6-1",
   "level": "2",
-  "url": "sec-VIII-6.html#sec-VIII-6-6-1",
+  "url": "sec-VIII-6-sols.html#sec-VIII-6-sols-6-1",
   "type": "Worksheet Exercise",
   "number": "8",
   "title": "Interpreting Integrals with the FTC.",
-  "body": " Interpreting Integrals with the FTC    Graph of rate function in gallons per day with respect to time (in days), with the area accumulated between day 4 and 10 shaded.    "
+  "body": " Interpreting Integrals with the FTC    Graph of rate function in gallons per day with respect to time (in days), with the area accumulated between day 4 and 10 shaded.     The FTC tells us how to interpret a definite integral when the function we're integrating has units. For example, if has units gallons per day and is an antiderivative of , then will have units of gallons. This tells us that an integral like tells us about the total change in gallons from day 4 to day 10.   "
 }
 ]
 
